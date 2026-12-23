@@ -23,7 +23,7 @@ const DEFAULT_TIERS: PricingTier[] = [
     id: 'growth',
     name: 'Growth',
     monthly: 79,
-    summary: 'For growing SaaS teams with higher usage.',
+    summary: 'For growing teams with higher usage.',
     features: ['Everything in Starter', 'Team seats & roles', 'Priority support', 'Usage analytics'],
     highlighted: true,
   },
@@ -78,7 +78,7 @@ export function PricingCalculator({
         <div className="flex flex-col justify-between gap-6 rounded-[var(--radius-kf)] border border-[var(--color-kf-border)] bg-[var(--color-kf-surface)] p-6 md:flex-row md:items-center">
           <div className="flex-1">
             <label htmlFor="kf-volume" className="block text-sm font-semibold text-[var(--color-kf-ink)]">
-              Monthly volume: <span className="font-mono">{volume.toLocaleString()}</span>
+              Monthly volume: <span className="font-mono tabular-nums">{volume.toLocaleString()}</span>
             </label>
             <input
               id="kf-volume"
@@ -117,7 +117,7 @@ export function PricingCalculator({
           </div>
         </div>
 
-        <div className="mt-8 grid gap-6 md:grid-cols-3">
+        <div className="mt-8 grid gap-6 md:grid-cols-3" aria-live="polite">
           {tiers.map((tier) => {
             const amount = priceFor(tier.monthly);
             const href = `${signupPath}?plan=${encodeURIComponent(tier.id)}&interval=${interval}&volume=${volume}`;
@@ -133,7 +133,7 @@ export function PricingCalculator({
                 <h2 className="font-[var(--font-display)] text-xl font-bold text-[var(--color-kf-ink)]">{tier.name}</h2>
                 <p className="mt-1 text-sm text-[var(--color-kf-muted)]">{tier.summary}</p>
                 <div className="mt-6 flex items-baseline gap-1">
-                  <span className="font-mono text-4xl font-bold tracking-tight text-[var(--color-kf-ink)]">${amount}</span>
+                  <span className="font-mono text-4xl font-bold tracking-tight tabular-nums text-[var(--color-kf-ink)]">${amount}</span>
                   <span className="text-sm text-[var(--color-kf-muted)]">/mo{interval === 'year' ? ' billed yearly' : ''}</span>
                 </div>
                 <ul className="mt-6 flex-1 space-y-2.5 text-sm text-[var(--color-kf-ink)]">
@@ -148,7 +148,7 @@ export function PricingCalculator({
                   href={href}
                   className={`mt-8 inline-flex h-11 w-full items-center justify-center rounded-[var(--radius-kf)] px-4 text-sm font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-kf-accent)] ${
                     tier.highlighted
-                      ? 'bg-[var(--color-kf-accent)] text-[var(--color-kf-on-accent)] hover:opacity-90'
+                      ? 'bg-[var(--color-kf-accent)] text-[var(--color-kf-on-accent)] hover:bg-[var(--color-kf-accent-hover)]'
                       : 'border border-[var(--color-kf-border)] text-[var(--color-kf-ink)] hover:bg-[var(--color-kf-muted-surface)]'
                   }`}
                 >

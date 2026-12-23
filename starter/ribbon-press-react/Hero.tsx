@@ -35,13 +35,13 @@ export function Hero({
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <a
               href={primaryHref}
-              className="inline-flex h-12 items-center rounded-[var(--radius-kf)] bg-[var(--color-kf-accent)] px-6 text-sm font-semibold text-[var(--color-kf-on-accent)] transition hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-kf-accent)]"
+              className="inline-flex h-12 items-center rounded-[var(--radius-kf)] bg-[var(--color-kf-accent)] px-6 text-sm font-semibold text-[var(--color-kf-on-accent)] transition hover:bg-[var(--color-kf-accent-hover)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-kf-accent)]"
             >
               {primaryLabel}
             </a>
             <a
               href={secondaryHref}
-              className="inline-flex h-12 items-center rounded-[var(--radius-kf)] border border-[var(--color-kf-border)] bg-[var(--color-kf-surface)] px-5 text-sm font-semibold text-[var(--color-kf-ink)] transition hover:opacity-85"
+              className="inline-flex h-12 items-center rounded-[var(--radius-kf)] border border-[var(--color-kf-border)] bg-[var(--color-kf-surface)] px-5 text-sm font-semibold text-[var(--color-kf-ink)] transition hover:border-[var(--color-kf-border-strong)]"
             >
               {secondaryLabel}
             </a>

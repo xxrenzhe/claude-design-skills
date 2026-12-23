@@ -7,8 +7,12 @@
   --color-kf-ink: #21201c;
   --color-kf-muted: #63635e;
   --color-kf-border: #e6e4df;
+  --color-kf-border-strong: #cfc9be;
   --color-kf-accent: #d6246e;
+  --color-kf-accent-hover: #b81d5d;
   --color-kf-on-accent: #ffffff;
+  --color-kf-error: #b91c1c;
+  --color-kf-success: #15803d;
   --font-display: "Newsreader", Georgia, serif;
   --font-sans: "Inter", system-ui, sans-serif;
   --radius-kf: 12px;
