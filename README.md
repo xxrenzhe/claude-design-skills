@@ -37,7 +37,12 @@ Two practical takeaways shaped every skill in this repository:
 
 ## Quick Install (10 seconds)
 
-### Claude Code (`.claude/skills/`)
+### Via `skills` CLI (Claude Code, Cursor, Codex, Antigravity, Windsurf)
+```bash
+npx skills add xxrenzhe/claude-design-skills
+```
+
+### Or via curl into Claude Code (`.claude/skills/`)
 ```bash
 curl -fsSL https://raw.githubusercontent.com/xxrenzhe/claude-design-skills/main/scripts/install.sh | bash
 ```
