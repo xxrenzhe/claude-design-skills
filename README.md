@@ -18,7 +18,7 @@ Most "design prompt" repos fail for a predictable reason. In December 2026, we r
 
 Two practical takeaways shaped every skill in this repository:
 1. **Abstract taste adjectives fail.** Telling an AI "make it clean and modern" produces generic purple-gradient cards. Concrete constraints (surface elevation ladder, exact typographic ratio, explicit section rhythm, forbidden patterns, and interactive state handoff rules) work.
-2. **Spec + runnable reference code beats spec alone.** That is why this repo ships both `SKILL.md` rules **and** a runnable clean-room pricing starter under [`starter/ribbon-press-pricing/`](./starter/ribbon-press-pricing/).
+2. **Spec + runnable reference code beats spec alone.** That is why this repo ships `SKILL.md` rules **plus** clean-room runnable pricing starters in both zero-dependency HTML/CSS/JS ([`starter/ribbon-press-pricing/`](./starter/ribbon-press-pricing/)) and **React + TypeScript + Tailwind v4** ([`starter/ribbon-press-react/`](./starter/ribbon-press-react/)).
 
 ---
 
@@ -63,10 +63,13 @@ npx serve starter/ribbon-press-pricing
 # open http://localhost:3000/pricing/
 ```
 
+Or drop the native **React + TypeScript + Tailwind v4** starter components directly into Next.js App Router or React + Vite from [`starter/ribbon-press-react/`](./starter/ribbon-press-react/) (`theme.css`, `Navbar.tsx`, `Hero.tsx`, `PricingCalculator.tsx`, `SignupHandoff.tsx`).
+
 ---
 
 ## Free Companion Tools
 
+- **Zero-Dependency CLI (`url-to-design-md`):** Generate `DESIGN.md`, `SKILL.md`, Tailwind v4 `theme.css`, and `tokens.json` straight from your terminal → **[github.com/xxrenzhe/url-to-design-md](https://github.com/xxrenzhe/url-to-design-md)** (`npx github:xxrenzhe/url-to-design-md https://example.com --format tailwind`)
 - **Free URL → `DESIGN.md` & `SKILL.md` Extractor (No Login):** Paste any public URL, DevTools snapshot, or HTML/CSS to extract colors, fonts, spacing, radii, and WCAG contrast into `SKILL.md`, `DESIGN.md`, `theme.css` (CSS vars / Tailwind v4 `@theme` / shadcn), and `tokens.json` → **[kitfold.dev/extract](https://kitfold.dev/extract)**
 - **Live Brand Preview Studio (1440 / 768 / 390px):** Try your own brand name and accent color live in the browser → **[kitfold.dev/studio](https://kitfold.dev/studio)**
 - **Full Multi-Page Kits (Paid):** Need complete multi-page clean-room runnable HTML/CSS/JS starter code + Next.js/Tailwind porting prompts + MCP server access across 20 website styles? → **[kitfold.dev/templates](https://kitfold.dev/templates)** ($29 once per kit, or $99 once for the full library).

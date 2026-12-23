@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-kf-bg: #fdfdfc;
+  --color-kf-surface: #ffffff;
+  --color-kf-muted-surface: #f4f2ee;
+  --color-kf-ink: #21201c;
+  --color-kf-muted: #63635e;
+  --color-kf-border: #e6e4df;
+  --color-kf-accent: #d6246e;
+  --color-kf-on-accent: #ffffff;
+  --font-display: "Newsreader", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --radius-kf: 12px;
+}
