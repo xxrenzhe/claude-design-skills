@@ -7,9 +7,9 @@ description: Build a SaaS pricing page with billing toggle or volume slider that
 
 Use this skill when building or fixing a SaaS pricing page and its handoff to signup or checkout.
 
-## The Bug Almost Every AI Pricing Page Ships
+## The bug to look for
 
-AI coding agents routinely build a working billing toggle or usage slider on `/pricing`, then wire the CTA button to a static `href="/signup"` or `#`. The moment a user clicks "Start with Annual / 5,000 units", `/signup` resets to Monthly / starter tier.
+It is easy to build a working billing toggle or usage slider on `/pricing` and still wire the CTA button to a static `href="/signup"` or `#`. The moment a user clicks "Start with Annual / 5,000 units", `/signup` resets to Monthly / starter tier.
 
 ## Required Contract
 
@@ -30,7 +30,7 @@ AI coding agents routinely build a working billing toggle or usage slider on `/p
 
 - Switch Monthly -> Yearly and move the volume slider to two different tiers.
 - Click the tier CTA, verify URL params and displayed price on `/signup`, reload `/signup`, then hit browser Back and confirm `/pricing` still reflects the chosen tier.
-- Verify `document.documentElement.scrollWidth <= window.innerWidth + 1` at `1440px` and `390px`.
+- Verify `document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1` at `1440px` and `390px`.
 
 ---
 See a working clean-room pricing-to-signup starter in `starter/ribbon-press-pricing/` or full multi-page kits at https://kitfold.dev/examples/ribbon-press.

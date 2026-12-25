@@ -29,7 +29,7 @@ Use this skill when building or redesigning a light-mode SaaS marketing site, pr
 
 1. **Above the fold**: Left-aligned headline + 1 concise subhead + 1 primary CTA + 1 secondary text link alongside a structured product window showing real UI controls (not an empty box).
 2. **Explicit component states**: Every interactive button, input, tab, and link MUST define `:hover`, `:active`, `:focus-visible` (`2px solid` high-contrast ring with `2px` offset), and `:disabled` styles.
-3. **Dual-width verification**: Inspect both `1440px` desktop and `390px` mobile before finishing (`scrollWidth <= innerWidth + 1`).
+3. **Dual-width verification**: Inspect both `1440px` desktop and `390px` mobile before finishing (`document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1`).
 
 ---
 Need full multi-page clean-room starter code + design rules? See https://kitfold.dev/templates or extract tokens from any public URL free at https://kitfold.dev/extract.

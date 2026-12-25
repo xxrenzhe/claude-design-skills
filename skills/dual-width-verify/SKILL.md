@@ -13,7 +13,9 @@ Run this snippet in Playwright, Puppeteer, or DevTools console on every modified
 
 ```js
 (() => {
-  const overflow = Math.max(0, document.documentElement.scrollWidth - window.innerWidth);
+  // Not window.innerWidth: on a phone (and in Chrome's phone emulation) it grows with a page that is too wide, so the fault reads as 0.
+  const width = document.documentElement.clientWidth;
+  const overflow = Math.max(0, document.documentElement.scrollWidth - width);
   const h1s = [...document.querySelectorAll('h1')].map((el) => el.textContent?.trim());
   const brokenImages = [...document.images]
     .filter((img) => img.complete && img.naturalWidth === 0)
@@ -26,12 +28,13 @@ Run this snippet in Playwright, Puppeteer, or DevTools console on every modified
       return hit && !el.contains(hit) && !hit.contains(el);
     })
     .map((el) => el.textContent?.trim().slice(0, 40));
-  return { width: window.innerWidth, overflow, h1Count: h1s.length, brokenImages, occludedCtas };
+  return { width, overflow, h1Count: h1s.length, brokenImages, occludedCtas };
 })();
 ```
 
 ## Pass Criteria
 
+0. `width` is the width you meant to test. If it is not, the page has no viewport meta tag or the emulation is off.
 1. `overflow <= 1` at both `1440px` and `390px`.
 2. `h1Count === 1` on every public page.
 3. `brokenImages.length === 0`.

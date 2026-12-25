@@ -27,4 +27,4 @@ Use this skill when building dark-mode developer tools, CLI/MCP docs, SaaS dashb
 4. **Code block discipline**: Monospace font (`JetBrains Mono`, `ui-monospace`), `font-size: 13px`, `line-height: 1.6`, horizontal scroll on narrow screens (`overflow-x: auto`) so long commands never break `390px` mobile layout.
 
 ---
-Explore dark-mode multi-page kits (Lime Night, Orbit Edge, Spark Bar, Slate Track) at https://kitfold.dev/templates.
+Explore dark-mode multi-page kits (Lime Night, Spark Bar, Slate Track) at https://kitfold.dev/templates.
