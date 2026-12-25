@@ -32,4 +32,4 @@ Use this skill when building or redesigning a light-mode SaaS marketing site, pr
 3. **Dual-width verification**: Inspect both `1440px` desktop and `390px` mobile before finishing (`document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1`).
 
 ---
-Need full multi-page clean-room starter code + design rules? See https://kitfold.dev/templates or extract tokens from any public URL free at https://kitfold.dev/extract.
+Need full multi-page clean-room starter code + design rules? See https://kitfold.dev/templates or extract tokens from any public URL free at https://kitfold.dev/extract

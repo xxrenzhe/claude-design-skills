@@ -18,7 +18,7 @@ Use this skill when a user shares a reference website ("I like the visual feel o
 
 You can generate clean-room `SKILL.md`, `DESIGN.md`, `theme.css` (CSS Variables, Tailwind v4 `@theme`, or shadcn/ui format), and `tokens.json` from any public URL, browser DevTools snapshot, or pasted HTML/CSS with no login at:
 
-- **https://kitfold.dev/extract**
+- https://kitfold.dev/extract
 
 ## Turning Tokens into a Multi-Page Site
 

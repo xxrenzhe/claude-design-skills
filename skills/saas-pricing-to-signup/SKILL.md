@@ -33,4 +33,4 @@ It is easy to build a working billing toggle or usage slider on `/pricing` and s
 - Verify `document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1` at `1440px` and `390px`.
 
 ---
-See a working clean-room pricing-to-signup starter in `starter/ribbon-press-pricing/` or full multi-page kits at https://kitfold.dev/examples/ribbon-press.
+See a working clean-room pricing-to-signup starter in `starter/ribbon-press-pricing/` or full multi-page kits at https://kitfold.dev/examples/ribbon-press

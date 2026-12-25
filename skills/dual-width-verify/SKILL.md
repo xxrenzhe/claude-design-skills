@@ -46,4 +46,4 @@ Run this snippet in Playwright, Puppeteer, or DevTools console on every modified
 Always report which checks actually ran in a real browser and explicitly list anything that could not be verified (e.g., if no browser was available in the current environment).
 
 ---
-Built from the verification workflow used across https://kitfold.dev.
+Built from the verification workflow used across https://kitfold.dev

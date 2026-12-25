@@ -24,4 +24,4 @@ Use this skill when upgrading the UI of an existing web app (Next.js, React, Ast
    - Do not submit live forms, trigger real charges, or deploy to production without explicit confirmation.
 
 ---
-Every Kitfold kit includes `START.md` and `FRAMEWORK-PORT.md` built around these exact guardrails: https://kitfold.dev/templates.
+Every Kitfold kit includes `START.md` and `FRAMEWORK-PORT.md` built around these exact guardrails: https://kitfold.dev/templates
