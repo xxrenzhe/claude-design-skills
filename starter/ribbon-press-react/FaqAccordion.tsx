@@ -30,7 +30,7 @@ export function FaqAccordion({
   return (
     <section className="bg-[var(--color-kf-bg)] py-16">
       <div className="mx-auto max-w-3xl px-4 sm:px-6">
-        <h2 className="font-[var(--font-display)] text-2xl font-bold tracking-tight text-[var(--color-kf-ink)] sm:text-3xl">
+        <h2 className="font-display text-2xl font-heading tracking-tight text-[var(--color-kf-ink)] sm:text-3xl">
           {heading}
         </h2>
         <div className="mt-8 divide-y divide-[var(--color-kf-border)] border-y border-[var(--color-kf-border)]">

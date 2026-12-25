@@ -34,7 +34,7 @@ export function FeatureGrid({
   return (
     <section className="bg-[var(--color-kf-bg)] py-16">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <h2 className="max-w-xl font-[var(--font-display)] text-2xl font-bold tracking-tight text-[var(--color-kf-ink)] sm:text-4xl">
+        <h2 className="max-w-xl font-display text-2xl font-heading tracking-tight text-[var(--color-kf-ink)] sm:text-4xl">
           {heading}
         </h2>
         <div className="mt-10 grid gap-6 md:grid-cols-3">
@@ -43,10 +43,10 @@ export function FeatureGrid({
               key={item.title}
               className="rounded-[var(--radius-kf)] border border-[var(--color-kf-border)] bg-[var(--color-kf-surface)] p-6 transition hover:-translate-y-0.5 hover:border-[var(--color-kf-border-strong)]"
             >
-              <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[var(--color-kf-accent)]">
+              <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[var(--color-kf-link)]">
                 {item.eyebrow}
               </p>
-              <h3 className="mt-3 font-[var(--font-display)] text-lg font-bold text-[var(--color-kf-ink)]">
+              <h3 className="mt-3 font-display text-lg font-heading text-[var(--color-kf-ink)]">
                 {item.title}
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-[var(--color-kf-muted)]">

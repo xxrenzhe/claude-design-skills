@@ -16,7 +16,7 @@ export function SignupHandoff({
     setSelection({
       plan: q.get('plan') || 'growth',
       interval: q.get('interval') === 'month' ? 'month' : 'year',
-      volume: q.get('volume') || '2500',
+      volume: /^\d{1,9}$/.test(q.get('volume') ?? '') ? q.get('volume')! : '2500',
     });
   }, []);
 
@@ -40,13 +40,13 @@ export function SignupHandoff({
       <div className="mx-auto grid max-w-4xl gap-8 px-4 sm:px-6 md:grid-cols-2">
         <aside className="rounded-[var(--radius-kf)] border border-[var(--color-kf-border)] bg-[var(--color-kf-muted-surface)] p-6">
           <p className="text-xs font-semibold uppercase tracking-wider text-[var(--color-kf-muted)]">Selected plan</p>
-          <h1 className="mt-2 font-[var(--font-display)] text-2xl font-bold capitalize text-[var(--color-kf-ink)]">
+          <h1 className="mt-2 font-display text-2xl font-heading capitalize text-[var(--color-kf-ink)]">
             {selection.plan} ({selection.interval === 'year' ? 'Yearly' : 'Monthly'})
           </h1>
           <p className="mt-2 text-sm text-[var(--color-kf-muted)]">
             Volume tier: <strong className="font-mono tabular-nums text-[var(--color-kf-ink)]">{Number(selection.volume).toLocaleString()}</strong> / month
           </p>
-          <a href={`/pricing?interval=${selection.interval}&volume=${selection.volume}`} className="mt-4 inline-block text-sm font-semibold text-[var(--color-kf-accent)] underline">
+          <a href={`/pricing?interval=${selection.interval}&volume=${selection.volume}`} className="mt-4 inline-block text-sm font-semibold text-[var(--color-kf-link)] underline">
             ← Change plan
           </a>
         </aside>

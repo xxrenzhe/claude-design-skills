@@ -26,7 +26,7 @@ export function Hero({
           <p className="inline-flex items-center rounded-full border border-[var(--color-kf-border)] bg-[var(--color-kf-muted-surface)] px-3 py-1 text-xs font-semibold tracking-wide text-[var(--color-kf-muted)]">
             {kicker}
           </p>
-          <h1 className="mt-5 font-[var(--font-display)] text-4xl font-bold leading-[1.08] tracking-tight text-[var(--color-kf-ink)] sm:text-6xl">
+          <h1 className="mt-5 font-display text-4xl font-heading leading-[1.08] tracking-tight text-[var(--color-kf-ink)] sm:text-6xl">
             {headline}
           </h1>
           <p className="mt-5 text-base leading-relaxed text-[var(--color-kf-muted)] sm:text-lg">

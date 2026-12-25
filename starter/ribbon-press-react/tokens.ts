@@ -13,6 +13,7 @@ export const KF_TOKENS = {
     accent: "#d6246e",
     accentHover: "#b81d5d",
     onAccent: "#ffffff",
+    link: "#a81c55",
     error: "#b91c1c",
     success: "#15803d",
   },

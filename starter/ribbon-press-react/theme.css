@@ -13,7 +13,9 @@
   --color-kf-on-accent: #ffffff;
   --color-kf-error: #b91c1c;
   --color-kf-success: #15803d;
+  --color-kf-link: #a81c55;
   --font-display: "Newsreader", Georgia, serif;
   --font-sans: "Inter", system-ui, sans-serif;
+  --font-weight-heading: 500;
   --radius-kf: 12px;
 }

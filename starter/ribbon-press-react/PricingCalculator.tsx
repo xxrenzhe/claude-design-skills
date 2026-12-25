@@ -130,7 +130,7 @@ export function PricingCalculator({
                     : 'border-[var(--color-kf-border)] bg-[var(--color-kf-surface)]'
                 }`}
               >
-                <h2 className="font-[var(--font-display)] text-xl font-bold text-[var(--color-kf-ink)]">{tier.name}</h2>
+                <h2 className="font-display text-xl font-heading text-[var(--color-kf-ink)]">{tier.name}</h2>
                 <p className="mt-1 text-sm text-[var(--color-kf-muted)]">{tier.summary}</p>
                 <div className="mt-6 flex items-baseline gap-1">
                   <span className="font-mono text-4xl font-bold tracking-tight tabular-nums text-[var(--color-kf-ink)]">${amount}</span>
@@ -139,7 +139,7 @@ export function PricingCalculator({
                 <ul className="mt-6 flex-1 space-y-2.5 text-sm text-[var(--color-kf-ink)]">
                   {tier.features.map((f) => (
                     <li key={f} className="flex items-start gap-2">
-                      <span aria-hidden="true" className="text-[var(--color-kf-accent)]">✓</span>
+                      <span aria-hidden="true" className="text-[var(--color-kf-link)]">✓</span>
                       <span>{f}</span>
                     </li>
                   ))}

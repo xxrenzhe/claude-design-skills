@@ -47,7 +47,7 @@ export function Footer({
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="grid gap-10 md:grid-cols-5">
           <div className="md:col-span-2">
-            <a href="/" className="font-[var(--font-display)] text-lg font-bold text-[var(--color-kf-ink)]">
+            <a href="/" className="font-display text-lg font-heading text-[var(--color-kf-ink)]">
               {brand}
             </a>
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-[var(--color-kf-muted)]">{tagline}</p>

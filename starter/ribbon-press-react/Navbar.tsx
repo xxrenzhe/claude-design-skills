@@ -33,7 +33,7 @@ export function Navbar({
   return (
     <header className="sticky top-0 z-40 border-b border-[var(--color-kf-border)] bg-[var(--color-kf-bg)]/95 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
-        <a href="/" className="font-[var(--font-display)] text-xl font-bold tracking-tight text-[var(--color-kf-ink)]">
+        <a href="/" className="font-display text-xl font-heading tracking-tight text-[var(--color-kf-ink)]">
           {brand}
         </a>
         <nav aria-label="Main" className="hidden items-center gap-7 md:flex">
