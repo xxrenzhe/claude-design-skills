@@ -1,24 +1,24 @@
 # claude-design-skills
 
-Production-tested `SKILL.md` design rules, a 1440px/390px layout verification protocol, and a clean-room runnable SaaS pricing starter for **Claude Code**, **Cursor**, and **Codex**.
+`SKILL.md` design rules, a check of layouts at 1440px and 390px, and a runnable SaaS pricing page to start from, for **Claude Code**, **Cursor**, and **Codex**.
 
 > **Disclosure:** Maintained by [Kitfold](https://kitfold.dev). Everything in this repository is MIT-licensed and free to use in personal and commercial projects.
 
 ---
 
-## Why this repo exists (our blind test findings)
+## What we tested, and what we did not
 
-Most "design prompt" repos fail for a predictable reason. In December 2026, we ran a blind forced-choice evaluation across 12 isolated first builds comparing raw prompts, screenshots, and Markdown design specs in an AI coding agent:
+In December 2026 we asked a coding agent to build after one chosen design, two builds for each way of describing it. Four AI judges who did not know which was which scored how close each build came to that design:
 
-| What we gave the agent | Layout fidelity score | Blind reviewers accepting the build |
+| What the agent got | Likeness, average of 100 | Judges who accepted it |
 |---|---:|---:|
-| Abstract design tokens & copy spec (no visual block descriptions) | 46.25 / 100 | 0 / 4 |
-| Design spec + explicit block-by-block visual structure (`What it looks like`) | **80.75 / 100** | **4 / 4** |
-| Reference screenshot alone | 78.25–81.5 / 100 | 4 / 4 |
+| Sizes, colors and copy, but no description of how each block looks | 46 | 0 of 4 |
+| The same, plus a description of how each block looks | 73 in the first round; a second draft got 81 in the next | 4 of 4 |
+| Screenshots of the design | 82, then 78 | 4 of 4 |
 
-Two practical takeaways shaped every skill in this repository:
-1. **Abstract taste adjectives fail.** Telling an AI "make it clean and modern" produces generic purple-gradient cards. Concrete constraints (surface elevation ladder, exact typographic ratio, explicit section rhythm, forbidden patterns, and interactive state handoff rules) work.
-2. **Spec + runnable reference code beats spec alone.** That is why this repo ships `SKILL.md` rules **plus** clean-room runnable pricing starters in both zero-dependency HTML/CSS/JS ([`starter/ribbon-press-pricing/`](./starter/ribbon-press-pricing/)) and **React + TypeScript + Tailwind v4** ([`starter/ribbon-press-react/`](./starter/ribbon-press-react/)).
+That is a small test of one design, and the two rounds used different photos. It says one thing: **if you want an agent to follow a certain design, describe how each block looks. Sizes and colors alone are not enough.** The skills here are written that way.
+
+It does not say that a design package makes a better website. We asked that too, in a separate test of two designs with three AI judges: when they chose which build they would rather start their own site from, builds from a plain request won 12 to 0 against builds from our full package. We have not measured what the skills in this repository change on their own, except on [one page, before and after](https://kitfold.dev/blog/claude-design-skills).
 
 ---
 
@@ -35,7 +35,7 @@ Two practical takeaways shaped every skill in this repository:
 
 ---
 
-## Quick Install (10 seconds)
+## Install
 
 ### Via `skills` CLI (Claude Code, Cursor, Codex, Antigravity, Windsurf)
 ```bash
@@ -69,7 +69,7 @@ Or drop the native **React + TypeScript + Tailwind v4** starter components direc
 
 ## Free Companion Tools
 
-- **Zero-Dependency CLI (`url-to-design-md`):** Generate `DESIGN.md`, `SKILL.md`, Tailwind v4 `theme.css`, and `tokens.json` straight from your terminal → **[github.com/xxrenzhe/url-to-design-md](https://github.com/xxrenzhe/url-to-design-md)** (`npx url-to-design-md https://example.com --format tailwind`)
+- **Command-line tool ([`url-to-design-md`](https://www.npmjs.com/package/url-to-design-md) on npm):** Generate `DESIGN.md`, `SKILL.md`, Tailwind v4 `theme.css`, and `tokens.json` straight from your terminal → **[github.com/xxrenzhe/url-to-design-md](https://github.com/xxrenzhe/url-to-design-md)** (`npx url-to-design-md https://example.com --format tailwind`)
 - **Free URL → `DESIGN.md` & `SKILL.md` Extractor (No Login):** Paste any public URL, DevTools snapshot, or HTML/CSS to extract colors, fonts, spacing, radii, and WCAG contrast into `SKILL.md`, `DESIGN.md`, `theme.css` (CSS vars / Tailwind v4 `@theme` / shadcn), and `tokens.json` → **[kitfold.dev/extract](https://kitfold.dev/extract)**
 - **Live Brand Preview Studio (1440 / 768 / 390px):** Try your own brand name and accent color live in the browser → **[kitfold.dev/studio](https://kitfold.dev/studio)**
 - **Full Multi-Page Kits (Paid):** Need complete multi-page clean-room runnable HTML/CSS/JS starter code + Next.js/Tailwind porting prompts + MCP server access? → **[kitfold.dev/templates](https://kitfold.dev/templates)** ($29 once per kit, or $99 once for the full library).

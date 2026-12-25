@@ -27,6 +27,13 @@ if [ ${#SELECTED[@]} -eq 0 ]; then
 fi
 
 for skill in "${SELECTED[@]}"; do
+  if [[ " ${ALL_SKILLS[*]} " != *" ${skill} "* ]]; then
+    echo "There is no skill \"${skill}\". Known: ${ALL_SKILLS[*]}. Options: --cursor, --codex." >&2
+    exit 1
+  fi
+done
+
+for skill in "${SELECTED[@]}"; do
   url="https://raw.githubusercontent.com/${REPO}/${BRANCH}/skills/${skill}/SKILL.md"
   if [ "$MODE" = "cursor" ]; then
     mkdir -p ".cursor/rules"
