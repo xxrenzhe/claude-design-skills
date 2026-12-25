@@ -69,7 +69,7 @@ Or drop the native **React + TypeScript + Tailwind v4** starter components direc
 
 ## Free Companion Tools
 
-- **Zero-Dependency CLI (`url-to-design-md`):** Generate `DESIGN.md`, `SKILL.md`, Tailwind v4 `theme.css`, and `tokens.json` straight from your terminal → **[github.com/xxrenzhe/url-to-design-md](https://github.com/xxrenzhe/url-to-design-md)** (`npx github:xxrenzhe/url-to-design-md https://example.com --format tailwind`)
+- **Zero-Dependency CLI (`url-to-design-md`):** Generate `DESIGN.md`, `SKILL.md`, Tailwind v4 `theme.css`, and `tokens.json` straight from your terminal → **[github.com/xxrenzhe/url-to-design-md](https://github.com/xxrenzhe/url-to-design-md)** (`npx url-to-design-md https://example.com --format tailwind`)
 - **Free URL → `DESIGN.md` & `SKILL.md` Extractor (No Login):** Paste any public URL, DevTools snapshot, or HTML/CSS to extract colors, fonts, spacing, radii, and WCAG contrast into `SKILL.md`, `DESIGN.md`, `theme.css` (CSS vars / Tailwind v4 `@theme` / shadcn), and `tokens.json` → **[kitfold.dev/extract](https://kitfold.dev/extract)**
 - **Live Brand Preview Studio (1440 / 768 / 390px):** Try your own brand name and accent color live in the browser → **[kitfold.dev/studio](https://kitfold.dev/studio)**
 - **Full Multi-Page Kits (Paid):** Need complete multi-page clean-room runnable HTML/CSS/JS starter code + Next.js/Tailwind porting prompts + MCP server access? → **[kitfold.dev/templates](https://kitfold.dev/templates)** ($29 once per kit, or $99 once for the full library).
